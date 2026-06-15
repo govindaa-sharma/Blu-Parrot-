@@ -1,0 +1,20 @@
+security_id,symbol,security_name,asset_class,sector,country,exchange
+6b02f1f2-65d5-41b1-8173-4459a9a77c5e,RELIANCE.NS,Reliance Industries,Equity,Energy,India,NSE
+37304802-a0f1-4ee3-a854-39035ade40ed,HDFCBANK.NS,HDFC Bank,Equity,Financial Services,India,NSE
+04de0b5e-4e38-456a-a80b-ecc93c8d2bfe,ICICIBANK.NS,ICICI Bank,Equity,Financial Services,India,NSE
+0d140e60-21aa-4e77-8122-afad81c5b233,TCS.NS,TCS,Equity,Technology,India,NSE
+9c0b5c62-6978-4360-8ea8-e300c7394412,INFY.NS,Infosys,Equity,Technology,India,NSE
+58e9cda4-a758-4dab-920e-427e423ab5c8,ITC.NS,ITC,Equity,Consumer,India,NSE
+c07be90d-62a5-4cb7-9643-caa0981cca3b,HINDUNILVR.NS,Hindustan Unilever,Equity,Consumer,India,NSE
+075ea1cb-23fd-4ed4-9742-f530dad37413,SBIN.NS,State Bank of India,Equity,Financial Services,India,NSE
+a39cc6b2-9069-46ae-a7b5-11e7335be3dc,BAJFINANCE.NS,Bajaj Finance,Equity,Financial Services,India,NSE
+4d45b24d-28b4-4164-9597-074eca33d395,ASIANPAINT.NS,Asian Paints,Equity,Industrials,India,NSE
+8c6cf82c-a18c-4ce4-8965-f87d563c279d,AAPL,Apple,Equity,Technology,United States,NSE
+e88d4938-825a-43c0-bcb0-a0083bad06e4,MSFT,Microsoft,Equity,Technology,United States,NSE
+b46a2bf3-8b4d-4e05-9bf4-f0974a9682e2,NVDA,NVIDIA,Equity,Technology,United States,NSE
+56ec0be7-e6bd-412c-ba3d-86d677b10ec9,AMZN,Amazon,Equity,Consumer,United States,NSE
+11819a1a-4584-498c-9d92-214c545d11e0,GOLDBEES.NS,Gold ETF,Alternative,Gold,India,NSE
+721bdb4f-1e34-492e-a072-46c387d0a07d,NIFTYBEES.NS,Nifty ETF,Equity,ETF,India,NSE
+e10c2ce8-ad45-4f64-b43e-3cb02e8030cc,INDGOVBOND10Y,Indian Govt Bond 10Y,Debt,Government,United States,NSE
+d5f0fa8f-8847-4bce-91a8-3da7bfb2185d,CORPBOND,Corporate Bond,Debt,Corporate Debt,United States,NSE
+6952572f-41bc-4c27-a6a7-00ec3fe9de3d,CASH.INR,Cash Balance,Cash,Cash,United States,NSE

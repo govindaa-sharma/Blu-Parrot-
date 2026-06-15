@@ -1,0 +1,151 @@
+alert_id,portfolio_id,alert_type,severity,message,is_read,created_at
+3cfb4cad-6269-493f-8acc-b9f71b8d9689,68830521-add2-47a3-a3e9-0704c441e193,Drawdown Notice,LOW,Portfolio below recent peak.,False,2026-06-11 20:10:43.938405
+dddbe232-8334-4f00-ab3e-07d07929824a,ed18f312-b40f-4b51-a06c-b80dc5353913,Rebalancing Recommended,MEDIUM,Diversification below target.,False,2026-06-11 20:10:43.938737
+71e9fad5-a72d-4b10-8968-006a36bce211,ed18f312-b40f-4b51-a06c-b80dc5353913,Drawdown Notice,LOW,Portfolio below recent peak.,False,2026-06-11 20:10:43.938744
+ca67e506-aa14-4841-86cf-d8bdf495956e,2152104b-daf3-423e-9152-a3a01453aec3,Concentration Alert,HIGH,Portfolio risk exceeds threshold.,False,2026-06-11 20:10:43.939001
+a8b97b70-54c4-4187-af38-826cdca2ff1c,2152104b-daf3-423e-9152-a3a01453aec3,Drawdown Notice,LOW,Portfolio below recent peak.,False,2026-06-11 20:10:43.939008
+583fe2d7-6393-4437-a48a-29d035846550,dfb6b6f7-aa0b-4d0f-a530-15c83def4fd9,Rebalancing Recommended,MEDIUM,Diversification below target.,False,2026-06-11 20:10:43.939383
+8555c4b1-bc3e-4851-934c-d493ff90df61,dfb6b6f7-aa0b-4d0f-a530-15c83def4fd9,Drawdown Notice,LOW,Portfolio below recent peak.,False,2026-06-11 20:10:43.939390
+1eb08827-8444-44ec-95f0-142b5fb9ff6d,e4921350-5ad8-4588-a37f-539b0f9a9b35,Rebalancing Recommended,MEDIUM,Diversification below target.,False,2026-06-11 20:10:43.939679
+539be57d-0cbd-4a8f-8dbb-5c5c32b14b6c,e4921350-5ad8-4588-a37f-539b0f9a9b35,Drawdown Notice,LOW,Portfolio below recent peak.,False,2026-06-11 20:10:43.939684
+9589a489-f3d9-4b19-8ef6-2758d6ffc994,62170c26-fad7-4529-90bd-b9aeece0037b,Rebalancing Recommended,MEDIUM,Diversification below target.,False,2026-06-11 20:10:43.939920
+740d8c3a-5bbc-4cba-9509-0a4f033e97f6,62170c26-fad7-4529-90bd-b9aeece0037b,Drawdown Notice,LOW,Portfolio below recent peak.,False,2026-06-11 20:10:43.939925
+a927c4d7-2e56-4e1f-9931-f0741fabb3c1,c4764273-3a64-4fa7-b45d-7d8ac96d5f19,Drawdown Notice,LOW,Portfolio below recent peak.,False,2026-06-11 20:10:43.940289
+fe0a4293-5ac5-4265-9384-4b118eaf8c68,b50ab167-8c06-4d14-b3fe-52236bfffc3a,Drawdown Notice,LOW,Portfolio below recent peak.,False,2026-06-11 20:10:43.940540
+a8b8fc1a-bd52-4537-9f65-19bc14894e11,14961a52-5882-45af-ba02-2a61ea3fe0a5,Drawdown Notice,LOW,Portfolio below recent peak.,False,2026-06-11 20:10:43.940772
+40d27a44-91a9-495a-89c0-99b18aec5bd0,4ead2266-0635-4377-93e5-b4f0629dfd1e,Concentration Alert,HIGH,Portfolio risk exceeds threshold.,False,2026-06-11 20:10:43.940999
+3f1ccc1d-b7e7-4828-8f66-b6c200adecb6,4ead2266-0635-4377-93e5-b4f0629dfd1e,Drawdown Notice,LOW,Portfolio below recent peak.,False,2026-06-11 20:10:43.941006
+3ab66811-aad6-4b90-a716-f0bfad9ea82d,1e6ffd1a-d28c-4424-8899-897166095fcf,Drawdown Notice,LOW,Portfolio below recent peak.,False,2026-06-11 20:10:43.941270
+f34c75e5-7264-4128-849c-212bdee1772d,edd2e220-3152-4cab-9bf0-a7fbea001118,Rebalancing Recommended,MEDIUM,Diversification below target.,False,2026-06-11 20:10:43.941682
+14ab0ad2-5223-4b89-b9c7-b4436d9b695b,edd2e220-3152-4cab-9bf0-a7fbea001118,Drawdown Notice,LOW,Portfolio below recent peak.,False,2026-06-11 20:10:43.941687
+723f0419-001b-4ddd-bf46-d48d54ebde02,7b93e394-4734-4ee0-817c-c87e9b5bd444,Drawdown Notice,LOW,Portfolio below recent peak.,False,2026-06-11 20:10:43.941947
+00e857e8-edd0-4b51-8963-e103b443db4e,309f3c4b-6278-4a40-8ff8-ccfdd01efbd7,Drawdown Notice,LOW,Portfolio below recent peak.,False,2026-06-11 20:10:43.942188
+b71c25e1-16ae-466f-96dd-d3745dfde624,a7c97e6b-5dae-416e-b675-df27bf7642b2,Drawdown Notice,LOW,Portfolio below recent peak.,False,2026-06-11 20:10:43.942423
+81e94992-fbe4-4874-bbf9-488f67187868,bddf5ab9-c7f1-4481-9018-03bdf7003f5a,Drawdown Notice,LOW,Portfolio below recent peak.,False,2026-06-11 20:10:43.942639
+94472f6f-a306-4e81-8a75-728e567127f2,2a719f20-6329-4b2b-8caf-b68af18da24b,Rebalancing Recommended,MEDIUM,Diversification below target.,False,2026-06-11 20:10:43.942848
+6327d1aa-fb35-4a9f-9b30-cab6b07cba50,2a719f20-6329-4b2b-8caf-b68af18da24b,Drawdown Notice,LOW,Portfolio below recent peak.,False,2026-06-11 20:10:43.942853
+3df6d0f8-ccc2-486f-8cf9-a1b01d427e64,f0a71a61-a7a4-49c8-9f3b-6f4e7eeca178,Rebalancing Recommended,MEDIUM,Diversification below target.,False,2026-06-11 20:10:43.943077
+9e9bc317-2f40-4e86-a5e7-8e08d6d31265,f0a71a61-a7a4-49c8-9f3b-6f4e7eeca178,Drawdown Notice,LOW,Portfolio below recent peak.,False,2026-06-11 20:10:43.943082
+fcfb0a36-a953-4030-8697-2a1989a87e03,f4e19ab7-89a9-4f36-b919-45dbbc6bfc8e,Drawdown Notice,LOW,Portfolio below recent peak.,False,2026-06-11 20:10:43.943412
+17a5ed6b-6d91-4a9f-94b0-2b7b57eb25fa,02b8b91e-436a-497d-a468-377a59f28e11,Drawdown Notice,LOW,Portfolio below recent peak.,False,2026-06-11 20:10:43.943681
+aa6de87c-4e5a-4c1f-a08d-ae42f4e8ec08,e9d205a2-d8f7-4989-9550-8f6b0201f982,Concentration Alert,HIGH,Portfolio risk exceeds threshold.,False,2026-06-11 20:10:43.943897
+5de46408-6432-4f7f-ac65-8162f7a2492a,e9d205a2-d8f7-4989-9550-8f6b0201f982,Drawdown Notice,LOW,Portfolio below recent peak.,False,2026-06-11 20:10:43.943903
+b12a9300-1ab7-4615-acb6-f1cc1b9195bb,dfeb8ba7-d4fa-4123-9705-018b3b4fc2c2,Drawdown Notice,LOW,Portfolio below recent peak.,False,2026-06-11 20:10:43.944172
+6d89772f-1daf-49ab-81f7-dc09201df10a,ffa5708c-b256-4744-ac99-2c74fe9c173c,Drawdown Notice,LOW,Portfolio below recent peak.,False,2026-06-11 20:10:43.944408
+5e225250-4887-4482-93d9-55b89446df58,9c571f65-5f24-4f40-ad36-b2ad9c4acf32,Drawdown Notice,LOW,Portfolio below recent peak.,False,2026-06-11 20:10:43.944622
+b95925d5-d6c0-44fc-8a72-051e8c39c6f0,df3bd0f7-68c7-4a3f-a0c0-b16c23bd2d3c,Drawdown Notice,LOW,Portfolio below recent peak.,False,2026-06-11 20:10:43.944841
+be9d7fe2-a6da-4757-9bf1-3a9a9bb46fe7,21229049-19a7-481a-97d0-5237e3006dfb,Drawdown Notice,LOW,Portfolio below recent peak.,False,2026-06-11 20:10:43.945074
+d635cdfb-8d3a-451e-b14e-409d6da9821d,1c2a436a-2726-4a98-8826-7fe2fbb20d6f,Drawdown Notice,LOW,Portfolio below recent peak.,False,2026-06-11 20:10:43.945352
+22051121-8ed6-4253-a556-8376cf2e2eae,eb4da65e-7637-4510-b098-3f1089afae36,Rebalancing Recommended,MEDIUM,Diversification below target.,False,2026-06-11 20:10:43.945569
+fe055edc-e6f1-469b-bc0c-4cd7627e6cc6,eb4da65e-7637-4510-b098-3f1089afae36,Drawdown Notice,LOW,Portfolio below recent peak.,False,2026-06-11 20:10:43.945574
+7b220fe5-fa8c-4327-a648-6d7ce64d80fe,de9ab6e0-1a54-419d-a619-33fc9f69c1d9,Concentration Alert,HIGH,Portfolio risk exceeds threshold.,False,2026-06-11 20:10:43.945800
+7fc5eb7c-8dbb-4fde-8e0c-08d26fff19c3,de9ab6e0-1a54-419d-a619-33fc9f69c1d9,Drawdown Notice,LOW,Portfolio below recent peak.,False,2026-06-11 20:10:43.945806
+45b71251-56ec-41b7-96e0-7e3aa6128d95,f5497a04-56ff-4162-b687-ff03064b8885,Drawdown Notice,LOW,Portfolio below recent peak.,False,2026-06-11 20:10:43.946024
+ce191e74-b15d-48f4-b0d8-2f51cdbc462d,da03a444-287e-4e60-b4e7-09a046fa19bf,Rebalancing Recommended,MEDIUM,Diversification below target.,False,2026-06-11 20:10:43.946342
+7382dde8-7c42-49b7-8772-68d1c28f3390,da03a444-287e-4e60-b4e7-09a046fa19bf,Drawdown Notice,LOW,Portfolio below recent peak.,False,2026-06-11 20:10:43.946347
+37cec45c-8121-47b6-a5d7-cd886d0cdc45,f177f792-6f44-4bf3-abb1-26ed7427d047,Drawdown Notice,LOW,Portfolio below recent peak.,False,2026-06-11 20:10:43.946612
+ef082dd9-923b-4b3b-a2b7-c0d7b059797f,39e68110-52ea-4e10-84f9-19be5739543a,Concentration Alert,HIGH,Portfolio risk exceeds threshold.,False,2026-06-11 20:10:43.946927
+2d8cc1e7-22e5-4d72-8428-9502a359c3db,39e68110-52ea-4e10-84f9-19be5739543a,Drawdown Notice,LOW,Portfolio below recent peak.,False,2026-06-11 20:10:43.946936
+692c29ec-9e48-422c-a1d3-d9a8ffbaf97c,53dbbc91-bb8a-490b-8192-087879ba523d,Concentration Alert,HIGH,Portfolio risk exceeds threshold.,False,2026-06-11 20:10:43.947377
+486e3822-6388-40a8-ad1c-9ea773589d01,53dbbc91-bb8a-490b-8192-087879ba523d,Drawdown Notice,LOW,Portfolio below recent peak.,False,2026-06-11 20:10:43.947387
+8f353c03-f724-4495-81b5-ce929246c266,de767729-f6d8-461d-9d1d-3e665e0f5925,Rebalancing Recommended,MEDIUM,Diversification below target.,False,2026-06-11 20:10:43.947708
+a8975bb2-4763-4d7b-909d-432d834db988,de767729-f6d8-461d-9d1d-3e665e0f5925,Drawdown Notice,LOW,Portfolio below recent peak.,False,2026-06-11 20:10:43.947715
+ac7c8ebe-00c3-4228-9690-60d97f437406,d9b2bb3f-ab80-483a-bc8a-6e7b0eb4792e,Drawdown Notice,LOW,Portfolio below recent peak.,False,2026-06-11 20:10:43.948013
+ba54a512-e369-4e5c-97ee-148ea6680b7a,4ec17172-37d3-43d1-b61c-439c0ff2eaee,Drawdown Notice,LOW,Portfolio below recent peak.,False,2026-06-11 20:10:43.948279
+120487e4-c7c3-40b2-8b66-8ee4fb470b9b,339d7e6d-81f1-4e2e-8770-9b5ee588e9d9,Drawdown Notice,LOW,Portfolio below recent peak.,False,2026-06-11 20:10:43.948542
+3f4adbab-9463-4814-81cc-fbf586ae5e97,e58d7e24-b583-41c7-8adf-21b64166c92a,Rebalancing Recommended,MEDIUM,Diversification below target.,False,2026-06-11 20:10:43.948768
+8137bad0-5b02-4133-b76d-730c814da127,e58d7e24-b583-41c7-8adf-21b64166c92a,Drawdown Notice,LOW,Portfolio below recent peak.,False,2026-06-11 20:10:43.948773
+a7074d27-5236-4764-a99d-8f61b7172f25,42660b12-9da4-4792-951f-40a4aa85fa60,Concentration Alert,HIGH,Portfolio risk exceeds threshold.,False,2026-06-11 20:10:43.948995
+166791d2-b3cc-4e3d-b5b7-de5c7e4da79f,42660b12-9da4-4792-951f-40a4aa85fa60,Rebalancing Recommended,MEDIUM,Diversification below target.,False,2026-06-11 20:10:43.949000
+d468438f-43ec-4b53-918c-4f82fee129b8,42660b12-9da4-4792-951f-40a4aa85fa60,Drawdown Notice,LOW,Portfolio below recent peak.,False,2026-06-11 20:10:43.949004
+bb579acf-5489-4549-8177-ad2d08889244,0816f146-1a2c-440c-bdc0-ed987a03322c,Concentration Alert,HIGH,Portfolio risk exceeds threshold.,False,2026-06-11 20:10:43.949259
+1bc5e61a-2622-4cc8-b514-13455f8a1c19,0816f146-1a2c-440c-bdc0-ed987a03322c,Rebalancing Recommended,MEDIUM,Diversification below target.,False,2026-06-11 20:10:43.949264
+d2fa889f-b8df-43d5-a354-d3a778920b2c,0816f146-1a2c-440c-bdc0-ed987a03322c,Drawdown Notice,LOW,Portfolio below recent peak.,False,2026-06-11 20:10:43.949273
+731e56a4-ac4a-4439-b790-43b9ae264a6c,4c15da62-cd04-486f-abe2-61f558df1226,Drawdown Notice,LOW,Portfolio below recent peak.,False,2026-06-11 20:10:43.949713
+be05fc72-e037-44ea-aaf0-3c79a9f07a2b,5e36af83-f291-4936-b674-0fedae5e86e7,Drawdown Notice,LOW,Portfolio below recent peak.,False,2026-06-11 20:10:43.949940
+6cc74168-d705-41ca-846e-ec9713f74c1c,7dc535c9-9da4-434c-8f94-1e2d44cc551b,Drawdown Notice,LOW,Portfolio below recent peak.,False,2026-06-11 20:10:43.950167
+11812ec1-4131-4e8f-a276-749a19c31ba6,5a4eb4ea-c1ed-4e21-8f4f-2247da7266fe,Drawdown Notice,LOW,Portfolio below recent peak.,False,2026-06-11 20:10:43.950422
+e161f019-ae97-4025-b02c-2857d5a8dc47,c9f3caa8-9290-4ceb-aa99-94d542bdaf15,Rebalancing Recommended,MEDIUM,Diversification below target.,False,2026-06-11 20:10:43.950686
+3dbf1062-aeac-4fd5-9a41-52c7868455d7,c9f3caa8-9290-4ceb-aa99-94d542bdaf15,Drawdown Notice,LOW,Portfolio below recent peak.,False,2026-06-11 20:10:43.950693
+1bfe2444-cefd-49e3-8d1a-3e2cf9e25346,49170d6d-c153-4cfd-81ac-b47fad7ba18d,Drawdown Notice,LOW,Portfolio below recent peak.,False,2026-06-11 20:10:43.950915
+14084f28-73b3-48ed-b922-7280cabfde1c,b5854ee2-b563-4644-a14a-d5282a2fb849,Drawdown Notice,LOW,Portfolio below recent peak.,False,2026-06-11 20:10:43.951193
+d237d440-f6fc-48c4-9e5a-3ec63ec7b7da,25765078-49ab-4391-a624-8d5d52ef8ffe,Drawdown Notice,LOW,Portfolio below recent peak.,False,2026-06-11 20:10:43.951455
+10297fd0-9367-4757-9d7c-ad08d4b7abb4,295e6021-c90f-407e-b7b7-e5c884cb9475,Concentration Alert,HIGH,Portfolio risk exceeds threshold.,False,2026-06-11 20:10:43.951682
+117e9b67-89cc-4a95-8af4-fdb14d237b3b,295e6021-c90f-407e-b7b7-e5c884cb9475,Rebalancing Recommended,MEDIUM,Diversification below target.,False,2026-06-11 20:10:43.951687
+2522d05d-65da-4a38-be7d-49b229477357,295e6021-c90f-407e-b7b7-e5c884cb9475,Drawdown Notice,LOW,Portfolio below recent peak.,False,2026-06-11 20:10:43.951691
+e7cdd72a-faf6-40b2-9310-36752feaac8c,33ffc5fd-1b3a-4e35-88e7-5c18bef1c98d,Rebalancing Recommended,MEDIUM,Diversification below target.,False,2026-06-11 20:10:43.951908
+60a88bd3-1c8c-4aa9-847c-365ea76bce30,33ffc5fd-1b3a-4e35-88e7-5c18bef1c98d,Drawdown Notice,LOW,Portfolio below recent peak.,False,2026-06-11 20:10:43.951912
+34ca351f-3769-49a0-88b5-9cdfe10e87d4,e75e9a49-7831-48a4-9566-1a19324407c0,Rebalancing Recommended,MEDIUM,Diversification below target.,False,2026-06-11 20:10:43.952135
+64a794a9-1407-4189-835d-081b5e811a79,e75e9a49-7831-48a4-9566-1a19324407c0,Drawdown Notice,LOW,Portfolio below recent peak.,False,2026-06-11 20:10:43.952141
+cdb3b256-2f02-4c7a-85e9-0e466260bef8,d25d4bb9-3b49-495b-9f63-dcf4c9262a8b,Drawdown Notice,LOW,Portfolio below recent peak.,False,2026-06-11 20:10:43.952381
+045d1505-f9ec-4feb-ba28-72f99774707f,473d23ff-8dd8-469d-a880-697e1c3524bf,Concentration Alert,HIGH,Portfolio risk exceeds threshold.,False,2026-06-11 20:10:43.952607
+38b7e604-b43e-4a1c-a691-4ce41b601fc1,473d23ff-8dd8-469d-a880-697e1c3524bf,Rebalancing Recommended,MEDIUM,Diversification below target.,False,2026-06-11 20:10:43.952612
+b52a624e-9b1c-4713-86ee-9ba6acdab651,473d23ff-8dd8-469d-a880-697e1c3524bf,Drawdown Notice,LOW,Portfolio below recent peak.,False,2026-06-11 20:10:43.952616
+5b9985d3-35d9-410d-9a83-487bc9d908c4,2b75303f-9b63-4207-a67a-bd1f35b00cdb,Rebalancing Recommended,MEDIUM,Diversification below target.,False,2026-06-11 20:10:43.952829
+c38e05c0-d4d5-44f7-abff-87bb1176e06d,2b75303f-9b63-4207-a67a-bd1f35b00cdb,Drawdown Notice,LOW,Portfolio below recent peak.,False,2026-06-11 20:10:43.952833
+eb985d79-3227-4fda-a1e9-fbf0322372cb,fce37f45-b11b-4331-b850-8e256904ae39,Drawdown Notice,LOW,Portfolio below recent peak.,False,2026-06-11 20:10:43.953055
+65fb88a9-125e-4ac9-a976-b448747f0d04,e0b62e7e-2137-44da-b95c-b079b9e97726,Rebalancing Recommended,MEDIUM,Diversification below target.,False,2026-06-11 20:10:43.953387
+63e1b019-6713-4e7d-9355-22d7f9f9ff9f,e0b62e7e-2137-44da-b95c-b079b9e97726,Drawdown Notice,LOW,Portfolio below recent peak.,False,2026-06-11 20:10:43.953408
+844d4371-1df2-4b10-a274-6639c84c1989,ff9ac8d8-ca27-4815-9e72-ac7e5dd4e69f,Drawdown Notice,LOW,Portfolio below recent peak.,False,2026-06-11 20:10:43.953951
+265ad750-298c-4f2c-9dab-d9637abd65e7,c332783e-8334-4769-bf80-a2ef51bc5849,Concentration Alert,HIGH,Portfolio risk exceeds threshold.,False,2026-06-11 20:10:43.954275
+607305f9-d4be-4d1c-bb08-1b3d633521be,c332783e-8334-4769-bf80-a2ef51bc5849,Drawdown Notice,LOW,Portfolio below recent peak.,False,2026-06-11 20:10:43.954310
+cc650015-2bde-48d7-927c-2ea2a222d017,eb78a57f-bd0d-4a4f-9f12-372a47e912f8,Drawdown Notice,LOW,Portfolio below recent peak.,False,2026-06-11 20:10:43.954667
+3aae8061-4071-4d34-9010-2f4500a9e969,10716f05-0879-495c-9ef1-9971aaba0f86,Rebalancing Recommended,MEDIUM,Diversification below target.,False,2026-06-11 20:10:43.954919
+22c11662-65a2-4e6e-9f3b-aef9007f5a85,10716f05-0879-495c-9ef1-9971aaba0f86,Drawdown Notice,LOW,Portfolio below recent peak.,False,2026-06-11 20:10:43.954924
+3735ff82-8294-4bcb-b623-38c2a950227d,9150bd40-0b7a-42d8-a775-99c50b85d04f,Rebalancing Recommended,MEDIUM,Diversification below target.,False,2026-06-11 20:10:43.955187
+1652edba-b307-43ae-b27b-ebc4d2062acd,9150bd40-0b7a-42d8-a775-99c50b85d04f,Drawdown Notice,LOW,Portfolio below recent peak.,False,2026-06-11 20:10:43.955192
+af96736e-5bf5-4ea4-aca1-f8a06545a43f,b83fc727-49ea-4b02-b8b0-853b8b4430db,Drawdown Notice,LOW,Portfolio below recent peak.,False,2026-06-11 20:10:43.955427
+a6eaa95c-dc9e-41e5-8fa1-76055b2f564f,d3bfc838-b7ad-4fb5-9a44-2cd6c6b63a8e,Rebalancing Recommended,MEDIUM,Diversification below target.,False,2026-06-11 20:10:43.955648
+154d5a86-5d39-4c06-aef0-3e43fa2ce075,d3bfc838-b7ad-4fb5-9a44-2cd6c6b63a8e,Drawdown Notice,LOW,Portfolio below recent peak.,False,2026-06-11 20:10:43.955653
+02eef608-11bf-48e3-8953-f0ed79518a33,8bf5866f-cdbc-4b53-8406-06d1701e04cb,Concentration Alert,HIGH,Portfolio risk exceeds threshold.,False,2026-06-11 20:10:43.955887
+c99905f3-bb87-4761-8ac4-81ab0e1845b6,8bf5866f-cdbc-4b53-8406-06d1701e04cb,Drawdown Notice,LOW,Portfolio below recent peak.,False,2026-06-11 20:10:43.955893
+bc98bbb1-228a-42ba-a7bf-90f10e09f3a9,a5b5984f-df0c-4755-8a55-650dd74f3906,Drawdown Notice,LOW,Portfolio below recent peak.,False,2026-06-11 20:10:43.956136
+e2f4c32a-c428-45fb-8df9-00d46395047f,86064bea-6355-41d3-be16-252ad22ff62d,Drawdown Notice,LOW,Portfolio below recent peak.,False,2026-06-11 20:10:43.956391
+6efb09b6-adff-4f07-a5d6-1ba3f06263d9,7f38e794-bfab-4801-83d2-c9f5aa51ac41,Drawdown Notice,LOW,Portfolio below recent peak.,False,2026-06-11 20:10:43.956607
+71451cb0-d51a-4ca4-b879-766979b29a4a,639ffce5-d821-41ec-b661-caabe3213187,Concentration Alert,HIGH,Portfolio risk exceeds threshold.,False,2026-06-11 20:10:43.956826
+75703cd0-c6de-4d41-8d36-b794d55e021e,639ffce5-d821-41ec-b661-caabe3213187,Drawdown Notice,LOW,Portfolio below recent peak.,False,2026-06-11 20:10:43.956832
+1d2b9e24-6674-48d9-944c-13810bcc7f1f,f3004f35-da80-40d6-a270-91328561ca37,Drawdown Notice,LOW,Portfolio below recent peak.,False,2026-06-11 20:10:43.957052
+5d304cb5-874b-4a49-bbbe-ae8fbdebc505,6f546b85-f356-427d-bd80-d4633b201afe,Rebalancing Recommended,MEDIUM,Diversification below target.,False,2026-06-11 20:10:43.957276
+390e09ea-e423-405e-822c-32779db5dd83,6f546b85-f356-427d-bd80-d4633b201afe,Drawdown Notice,LOW,Portfolio below recent peak.,False,2026-06-11 20:10:43.957281
+6b445221-f60b-439d-8030-b260c15cca3a,78d239f1-ec67-4a40-ae1b-f53cf7cad498,Concentration Alert,HIGH,Portfolio risk exceeds threshold.,False,2026-06-11 20:10:43.957501
+37b5f8fc-81d9-483d-854d-dc6fc8b669cc,78d239f1-ec67-4a40-ae1b-f53cf7cad498,Drawdown Notice,LOW,Portfolio below recent peak.,False,2026-06-11 20:10:43.957507
+99c44a6a-9c06-43cb-a8e1-42ab20cc9ca4,1a44694b-cd8b-46d4-9d28-32d333f5c758,Drawdown Notice,LOW,Portfolio below recent peak.,False,2026-06-11 20:10:43.957727
+bad13a57-8479-454a-bd0c-0a6979590d4f,abbce648-17d2-4ca9-9034-9015ea22434c,Concentration Alert,HIGH,Portfolio risk exceeds threshold.,False,2026-06-11 20:10:43.957938
+2438dfc7-6648-47ed-bce6-eba12fe92d96,abbce648-17d2-4ca9-9034-9015ea22434c,Drawdown Notice,LOW,Portfolio below recent peak.,False,2026-06-11 20:10:43.957953
+992ea193-2168-42a1-a50c-2babc74189f8,8c85d6d0-ac2f-4bd7-b08c-55a7bfd44efb,Rebalancing Recommended,MEDIUM,Diversification below target.,False,2026-06-11 20:10:43.958181
+6d5a8d8c-a018-4d2a-aec6-f082698bb628,8c85d6d0-ac2f-4bd7-b08c-55a7bfd44efb,Drawdown Notice,LOW,Portfolio below recent peak.,False,2026-06-11 20:10:43.958186
+a98d2977-5789-4566-a11a-e2497daf55df,3da91a6e-4da2-4290-8bf0-c3bb57e3f04c,Drawdown Notice,LOW,Portfolio below recent peak.,False,2026-06-11 20:10:43.958497
+458e21b5-829c-42af-94ab-fa2372459d4b,9d520a82-1eb1-4c36-8b38-60dfbafdb6ad,Drawdown Notice,LOW,Portfolio below recent peak.,False,2026-06-11 20:10:43.958781
+9b1886f0-9296-4437-8abc-71372a078292,209a9a14-9999-4c1d-8b08-e41b0ea3c4ed,Drawdown Notice,LOW,Portfolio below recent peak.,False,2026-06-11 20:10:43.959044
+3619e6e0-6768-4bb9-9e79-c3716dd60793,c9243bdd-675a-4f97-a194-2ff0a3a432f3,Rebalancing Recommended,MEDIUM,Diversification below target.,False,2026-06-11 20:10:43.959273
+28c04b80-87f1-4725-bd1e-2c092774efc4,c9243bdd-675a-4f97-a194-2ff0a3a432f3,Drawdown Notice,LOW,Portfolio below recent peak.,False,2026-06-11 20:10:43.959278
+90f72a34-c895-42a6-be1c-88a051222e8c,a2261116-3638-4a68-927f-7ae96fc04e43,Drawdown Notice,LOW,Portfolio below recent peak.,False,2026-06-11 20:10:43.959505
+1666ffa4-c270-45a1-9005-0a71ad7e611e,03670f23-80c6-42b9-bf56-281c49aeb645,Drawdown Notice,LOW,Portfolio below recent peak.,False,2026-06-11 20:10:43.959720
+4ce0e771-ee09-4d44-b4e1-c64f2c5038d3,321d8185-fa73-4e88-ba6c-40d1ec3be383,Concentration Alert,HIGH,Portfolio risk exceeds threshold.,False,2026-06-11 20:10:43.959924
+a681c3d6-73e1-4c2d-afe6-046da2844783,321d8185-fa73-4e88-ba6c-40d1ec3be383,Rebalancing Recommended,MEDIUM,Diversification below target.,False,2026-06-11 20:10:43.959928
+ef2bc73f-a123-4523-a7cf-f3d1782db628,321d8185-fa73-4e88-ba6c-40d1ec3be383,Drawdown Notice,LOW,Portfolio below recent peak.,False,2026-06-11 20:10:43.959932
+c8154b28-f91a-481f-a670-9d7a18af28d8,c0a3f4c9-e069-43eb-9ad4-f5b5ba12a3a7,Drawdown Notice,LOW,Portfolio below recent peak.,False,2026-06-11 20:10:43.960179
+6b071d92-9b8e-4ce5-895f-eb4a40aeba93,4fb3c08e-3160-4814-9987-1b4ce3effddc,Concentration Alert,HIGH,Portfolio risk exceeds threshold.,False,2026-06-11 20:10:43.960569
+3a522669-6b80-4e72-8464-9c57ceaca348,4fb3c08e-3160-4814-9987-1b4ce3effddc,Rebalancing Recommended,MEDIUM,Diversification below target.,False,2026-06-11 20:10:43.960593
+ed54d504-8324-4108-b204-f612756c881c,4fb3c08e-3160-4814-9987-1b4ce3effddc,Drawdown Notice,LOW,Portfolio below recent peak.,False,2026-06-11 20:10:43.960599
+90e11bb1-517b-4767-a324-d100810d9e1d,66f30c96-abcd-45ad-aed8-ea78a579c40f,Drawdown Notice,LOW,Portfolio below recent peak.,False,2026-06-11 20:10:43.960975
+d966158e-f664-4306-a4fe-59abccb1e3e8,12d445df-8b19-4dd9-8cec-1e974ccd294f,Drawdown Notice,LOW,Portfolio below recent peak.,False,2026-06-11 20:10:43.961290
+136ef464-ec22-43d0-b191-8a6bbbde9d9b,10414a12-4d02-46f2-91bf-934af86cee71,Drawdown Notice,LOW,Portfolio below recent peak.,False,2026-06-11 20:10:43.961561
+9e00477b-4682-4496-ae02-d0835fc8e5ae,7df48ea4-4736-415e-a865-a67e362352b7,Drawdown Notice,LOW,Portfolio below recent peak.,False,2026-06-11 20:10:43.961812
+69a2fe9b-b25e-4977-8c62-eeb064fddebe,7b1b3cf5-78df-4a5b-b4b8-b0ecf997edf4,Drawdown Notice,LOW,Portfolio below recent peak.,False,2026-06-11 20:10:43.962052
+248ebb1f-2a0c-4e58-a4c7-4b2a2e3b1c49,b18288c0-5a27-43a5-a348-311c27ad07f4,Rebalancing Recommended,MEDIUM,Diversification below target.,False,2026-06-11 20:10:43.962308
+22dd364e-4630-4883-bf7d-4f6a9cb80747,b18288c0-5a27-43a5-a348-311c27ad07f4,Drawdown Notice,LOW,Portfolio below recent peak.,False,2026-06-11 20:10:43.962316
+99d0c205-ec88-43b8-aa58-0785d493a76a,7794ad43-0afd-473d-ad0d-9ae53d7a8b1c,Drawdown Notice,LOW,Portfolio below recent peak.,False,2026-06-11 20:10:43.962566
+e0d689d9-dccc-4069-b109-378324826bf4,bf3e68e0-0c5f-4619-b218-fad2b7f3840f,Drawdown Notice,LOW,Portfolio below recent peak.,False,2026-06-11 20:10:43.962788
+add2defc-bd01-4cdb-ac5b-7c721d03b379,2e7aeba4-51a5-4447-96e8-3aa57400e065,Rebalancing Recommended,MEDIUM,Diversification below target.,False,2026-06-11 20:10:43.962997
+0d5bea64-5982-42d3-ade7-5bb53f0a72fc,2e7aeba4-51a5-4447-96e8-3aa57400e065,Drawdown Notice,LOW,Portfolio below recent peak.,False,2026-06-11 20:10:43.963002
+b19664bd-db78-43e0-b842-ed3ed45945de,2984175e-df9a-44a8-8260-9f9fe3a408d7,Rebalancing Recommended,MEDIUM,Diversification below target.,False,2026-06-11 20:10:43.963204
+2b744fb8-193f-4f1d-9946-2842ea46552e,2984175e-df9a-44a8-8260-9f9fe3a408d7,Drawdown Notice,LOW,Portfolio below recent peak.,False,2026-06-11 20:10:43.963208
+3ea957d6-e8c2-4973-a05c-f971d9d58224,87af7326-b5c0-4a4a-a699-48a40c505e12,Rebalancing Recommended,MEDIUM,Diversification below target.,False,2026-06-11 20:10:43.963419
+1d39cbde-520f-409a-b19e-79ba3d98a5bf,87af7326-b5c0-4a4a-a699-48a40c505e12,Drawdown Notice,LOW,Portfolio below recent peak.,False,2026-06-11 20:10:43.963423
+afab7948-4a1c-4af0-8057-65efc3d6bc8e,217d6f0b-eb77-45bd-872f-62e66fd496b7,Drawdown Notice,LOW,Portfolio below recent peak.,False,2026-06-11 20:10:43.963660
+eefe0f87-322d-4231-8ff5-da66c62078e6,918a6d09-fd19-4724-ac2e-41dad9f306d9,Concentration Alert,HIGH,Portfolio risk exceeds threshold.,False,2026-06-11 20:10:43.963880
+7a551e49-1a08-4b22-910d-939735d889bb,918a6d09-fd19-4724-ac2e-41dad9f306d9,Drawdown Notice,LOW,Portfolio below recent peak.,False,2026-06-11 20:10:43.963886
+61af9d66-6d10-4b21-a5ec-5e5071e44d28,57e7c2c8-4814-4ae2-a196-a0a48f666501,Drawdown Notice,LOW,Portfolio below recent peak.,False,2026-06-11 20:10:43.964092
+6577fa9d-d76c-4b5f-b3f5-1e1271fbcd91,a49ba4a2-1431-4dd5-a3f7-8ec56c03fc30,Drawdown Notice,LOW,Portfolio below recent peak.,False,2026-06-11 20:10:43.964326
+ab6588fc-5ce0-44f8-9905-16163a558028,fc13d58c-d0c4-4667-bdba-78879306c700,Drawdown Notice,LOW,Portfolio below recent peak.,False,2026-06-11 20:10:43.964542
